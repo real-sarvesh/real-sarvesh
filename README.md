@@ -1,4 +1,4 @@
-# Hi, I'm Sarvesh Doiphode 👋
+# Hi, I'm Sarvesh Doiphode 
 
 **BCA Applied Data Science Student | AI & ML Developer | Aspiring AI Systems Engineer**
 
@@ -6,7 +6,7 @@ I'm interested in building practical AI systems, intelligent applications and pr
 
 Currently exploring Computer Vision, Machine Learning, Generative AI, LLMs and AI agents.
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 **Vision360 — AI-Assisted CCTV Intelligence**
 - AI-powered video monitoring concept.
@@ -18,7 +18,7 @@ Currently exploring Computer Vision, Machine Learning, Generative AI, LLMs and A
 - Research exploring Pāṇini's Aṣṭādhyāyī as a verification layer for LLM outputs.
 - Won First Prize at an MIT ADT University symposium.
 
-### 🛠️ Technical Skills
+###  Technical Skills
 
 - **Languages:** Python, Java, SQL
 - **Data Science:** NumPy, Pandas, Matplotlib, Seaborn, SciPy
@@ -28,12 +28,12 @@ Currently exploring Computer Vision, Machine Learning, Generative AI, LLMs and A
 - **Databases:** PostgreSQL, MySQL, MongoDB, Pinecone
 - **Tools:** Git, GitHub, VS Code, Linux
 
-### 🎯 Currently Learning
+###  Currently Learning
 - Deep Learning and PyTorch
 - Computer Vision
 - Generative AI and AI Systems Engineering
 
-### 🤝 Connect
+###  Connect
 
 - LinkedIn: https://www.linkedin.com/in/sarvesh-doiphode-ba9980266
 - GitHub: https://github.com/real-sarvesh
